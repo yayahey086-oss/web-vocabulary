@@ -1,0 +1,21 @@
+[project]
+name = "vocabcard-generator"
+version = "1.0.0"
+#專案簡介（個人化單字與語料庫字卡生成器）。
+description = "Personalized Vocabulary & Corpus Flashcard Generator (VocabCard Generator)"
+#電腦必須安裝 Python 3.9或更新的版本才能執行這個專案。
+requires-python = ">=3.9"
+
+#核心必備套件
+dependencies = [
+    "nltk>=3.8.1",
+    "requests>=2.31.0",
+    "deep-translator>=1.11.4",
+    "tqdm>=4.66.0",
+]
+#開發者選用套件
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+#pytest>=8.0.0 是用來自動化測試程式碼有沒有 Bug 的工具

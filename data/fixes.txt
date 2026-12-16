@@ -1,0 +1,8 @@
+# 格式：單字=中文詞義|/音標/
+report=匯報
+article=文章
+library=圖書館
+worker=工作者
+expect=預期
+project=專案|/ˈpɹɒdʒɛkt/
+freelancer=自由工作者|/ˈfɹiːlɑːnsə/
